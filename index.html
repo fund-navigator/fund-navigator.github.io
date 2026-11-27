@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Навигатор фондов</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="index.html" data-t="brand">Навигатор фондов</a>
+    <span class="top-m" data-t="top_mid"></span>
+    <span class="proto" data-t="proto"></span>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="tiles" id="tiles" aria-hidden="true"></div>
+    <h1 data-t="hero_title"></h1>
+    <p class="lead" data-t="hero_lead"></p>
+    <div class="search" role="search">
+      <div class="q">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <div class="field">
+          <div class="mirror" id="mirror" aria-hidden="true"></div>
+          <textarea id="q" rows="1" spellcheck="false" autocomplete="off" data-t-ph="placeholder" aria-label="Поиск фонда по тегам" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list"></textarea>
+        </div>
+        <button class="clear" id="clear" type="button" hidden data-t="clear_btn">Сбросить</button>
+      </div>
+      <ul class="sug" id="sug" role="listbox" hidden></ul>
+      <div class="note" id="note" role="status" hidden></div>
+    </div>
+    <div class="sugg" id="sugg"><span class="sugg-l" data-t="popular_label"></span></div>
+  </section>
+
+  <section id="results" aria-live="polite" hidden>
+    <div class="meta"><span id="count"></span><span class="hint" data-t="results_hint"></span></div>
+    <div class="lgbt-note" id="lgbtnote" hidden></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</div>
+<script src="config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script src="texts.js"></script>
+<script src="data.js"></script>
+<script src="db.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+<script src="hotline.js"></script>
+</body>
+</html>
